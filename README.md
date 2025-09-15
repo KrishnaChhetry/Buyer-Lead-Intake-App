@@ -85,29 +85,6 @@ npm run dev
 
 Visit `http://localhost:3000` and sign in with any email for demo purposes.
 
-## Project Structure
-
-```
-src/
-├── app/                    # Next.js App Router pages
-│   ├── api/               # API routes
-│   │   └── buyers/        # Buyer CRUD operations
-│   ├── auth/              # Authentication pages
-│   ├── buyers/            # Buyer management pages
-│   └── layout.tsx         # Root layout
-├── components/            # React components
-│   ├── ui/               # Reusable UI components
-│   ├── buyers-list.tsx   # Main buyers table
-│   ├── buyer-detail.tsx  # Individual buyer view/edit
-│   └── new-buyer-form.tsx # Lead creation form
-├── lib/                  # Utilities and configurations
-│   ├── db/              # Database schema and connection
-│   ├── actions/         # Server actions
-│   ├── validations/     # Zod schemas
-│   └── utils.ts         # Helper functions
-└── __tests__/           # Test files
-```
-
 ## API Endpoints
 
 ### Buyers
