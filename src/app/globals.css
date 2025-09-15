@@ -1,8 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0b1020;
+  --foreground: #e6e6f0;
+  --muted: #94a3b8;
+  --card: rgba(255,255,255,0.06);
+  --card-border: rgba(255,255,255,0.12);
+  --primary: #8b5cf6; /* violet-500 */
+  --primary-600: #7c3aed;
+  --accent: #22d3ee; /* cyan-400 */
 }
 
 @theme inline {
@@ -12,15 +18,41 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Subtle starry gradient background */
+.app-bg {
+  background: radial-gradient(1200px 600px at 10% -10%, #1a1f35 0%, transparent 60%),
+              radial-gradient(1000px 500px at 90% -20%, #111827 0%, transparent 60%),
+              linear-gradient(180deg, #0b1020 0%, #0b1120 40%, #0a0f1a 100%);
+}
+
+/* Frosted card */
+.glass-card {
+  background: var(--card);
+  backdrop-filter: saturate(140%) blur(14px);
+  -webkit-backdrop-filter: saturate(140%) blur(14px);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.glass-border {
+  border: 1px solid var(--card-border);
 }
 
 body {
-  background: var(--background);
+  @apply text-[15px];
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background);
+}
+
+.heading-xl {
+  @apply text-4xl md:text-5xl font-extrabold leading-tight;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center px-5 py-2.5 rounded-md text-white;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-600) 100%);
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center px-4 py-2 rounded-md border border-white/10 text-white/90 hover:bg-white/5;
 }
