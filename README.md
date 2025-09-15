@@ -85,6 +85,7 @@ npm run dev
 
 Visit `http://localhost:3000` and sign in with any email for demo purposes.
 
+
 ## API Endpoints
 
 ### Buyers
@@ -206,7 +207,7 @@ NEXTAUTH_URL="https://your-domain.com"
 
 ## What's Implemented vs Skipped
 
-### ✅ Implemented
+### Implemented
 - Complete CRUD operations
 - Advanced filtering and search
 - CSV import/export with validation
@@ -218,7 +219,7 @@ NEXTAUTH_URL="https://your-domain.com"
 - Unit tests for validation
 - Responsive design
 
-### ⏭️ Skipped (Nice-to-haves)
+### Skipped (Nice-to-haves)
 - File upload for attachments
 - Advanced full-text search
 - Optimistic updates with rollback
@@ -235,7 +236,3 @@ NEXTAUTH_URL="https://your-domain.com"
 3. Make your changes
 4. Add tests for new functionality
 5. Submit a pull request
-
-## License
-
-MIT License - see LICENSE file for details
